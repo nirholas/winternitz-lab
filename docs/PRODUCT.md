@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Explore transaction sizing for Winternitz one-time signature payloads.
+Copy `key=value` notes about a payload into a hashed JSON `schemeStudy` envelope and show how the envelope's own size compares with the 4,096-byte Solana transaction v1 limit. It does no Winternitz cryptography and does not add up the sizes you enter.
 
 ## User flow
 
